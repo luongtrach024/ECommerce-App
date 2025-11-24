@@ -1,0 +1,56 @@
+﻿@model ECommerceAdmin.Models.Order
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Đơn hàng #" + Model.OrderID;
+}
+
+<h1>@ViewData["Title"]</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="OrderID" />
+            <input type="hidden" asp-for="AccountID" />
+            <input type="hidden" asp-for="OrderDate" />
+            <input type="hidden" asp-for="TotalAmount" />
+
+            <div class="card">
+                <div class="card-header">
+                    Thông tin chung
+                </div>
+                <div class="card-body">
+                    <dl class="row">
+                        <dt class="col-sm-4">Khách hàng:</dt>
+                        <dd class="col-sm-8">@(Model.Account?.FullName ?? "N/A")</dd>
+
+                        <dt class="col-sm-4">Ngày đặt:</dt>
+                        <dd class="col-sm-8">@Model.OrderDate.ToString("dd/MM/yyyy HH:mm")</dd>
+
+                        <dt class="col-sm-4">Tổng tiền:</dt>
+                        <dd class="col-sm-8">@Model.TotalAmount.ToString("N0") VNĐ</dd>
+                    </dl>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="Status" class="control-label">Trạng thái đơn hàng</label>
+                        <select asp-for="Status" class="form-control" asp-items="new SelectList(ViewBag.StatusList)">
+                        </select>
+                        <span asp-validation-for="Status" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group mt-3">
+                <input type="submit" value="Lưu thay đổi" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

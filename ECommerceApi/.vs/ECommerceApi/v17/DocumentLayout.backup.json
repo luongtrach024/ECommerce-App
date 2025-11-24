@@ -1,0 +1,576 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ECommerceProject\\ECommerceApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\orderupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\orderupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\createaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\createaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\services\\mailkitemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\services\\mailkitemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\mailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\mailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\ecommerceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\ecommerceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\orderdetailcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\orderdetailcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\updateaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\updateaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\data\\edbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\data\\edbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|d:\\ecommerceproject\\ecommerceapi\\ecommerceapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C6180-49E3-4686-B0F0-79C63506CECF}|ECommerceApi\\ECommerceApi.csproj|solutionrelative:ecommerceapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAHcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:28:13.65Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\ChangePasswordDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\ChangePasswordDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:56:40.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateAccountDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\CreateAccountDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\CreateAccountDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\CreateAccountDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\CreateAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T10:17:47.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA9wBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:27:53.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Program.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Program.cs",
+              "RelativeToolTip": "ECommerceApi\\Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:04:08.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\AccountsController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAAwCQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:27:14.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAcwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:18:00.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderUpdateDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\OrderUpdateDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\OrderUpdateDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\OrderUpdateDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\OrderUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:12:25.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDetailsController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\OrderDetailsController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\OrderDetailsController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\OrderDetailsController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\OrderDetailsController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwFwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:28:41.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerceApi\\appsettings.json",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\appsettings.json",
+              "RelativeToolTip": "ECommerceApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-01T13:13:49.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderCreateDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\OrderCreateDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\OrderCreateDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\OrderCreateDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\OrderCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:29:44.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MailSettings.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\MailSettings.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\MailSettings.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\MailSettings.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\MailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:12:04.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Services\\IEmailService.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Services\\IEmailService.cs",
+              "RelativeToolTip": "ECommerceApi\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:14:06.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MailKitEmailService.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Services\\MailKitEmailService.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Services\\MailKitEmailService.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Services\\MailKitEmailService.cs",
+              "RelativeToolTip": "ECommerceApi\\Services\\MailKitEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:20:35.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderDetailCreateDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\OrderDetailCreateDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\OrderDetailCreateDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\OrderDetailCreateDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\OrderDetailCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:29:20.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ECommerceApi.csproj",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\ECommerceApi.csproj",
+              "RelativeDocumentMoniker": "ECommerceApi\\ECommerceApi.csproj",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\ECommerceApi.csproj",
+              "RelativeToolTip": "ECommerceApi\\ECommerceApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-01T11:02:08.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\LoginResponseDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\LoginResponseDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T15:39:42.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateAccountDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\UpdateAccountDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\UpdateAccountDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\UpdateAccountDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\UpdateAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:13:48.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\RegisterDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T15:40:14.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:26:00.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\Order.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Order.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:00:07.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ECommerceApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ECommerceApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-01T13:10:14.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\LoginModel.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\LoginModel.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T06:52:09.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\OrderDetail.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:00:23.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EDbContext.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Data\\EDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Data\\EDbContext.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Data\\EDbContext.cs",
+              "RelativeToolTip": "ECommerceApi\\Data\\EDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:02:43.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ECommerceApi\\appsettings.Development.json",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\appsettings.Development.json",
+              "RelativeToolTip": "ECommerceApi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T12:53:48.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\WeatherForecast.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\WeatherForecast.cs",
+              "RelativeToolTip": "ECommerceApi\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:48:48.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\UpdateProductDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\UpdateProductDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:08:01.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Dtos\\CreateProductDto.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Dtos\\CreateProductDto.cs",
+              "RelativeToolTip": "ECommerceApi\\Dtos\\CreateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:07:29.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\Product.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Product.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:59:40.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\Category.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Category.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:59:22.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\Account.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Account.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:58:59.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ECommerceApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:48:45.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "ECommerceApi\\Models\\Role.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceApi\\ECommerceApi\\Models\\Role.cs",
+              "RelativeToolTip": "ECommerceApi\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:58:19.496Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

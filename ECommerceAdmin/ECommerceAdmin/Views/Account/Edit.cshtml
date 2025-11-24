@@ -1,0 +1,69 @@
+﻿@model ECommerceAdmin.Models.Account
+
+@{
+    ViewData["Title"] = "Chỉnh sửa tài khoản";
+}
+
+<h2>@ViewData["Title"]</h2>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Edit">
+            <input type="hidden" asp-for="AccountID" />
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Username" class="control-label">Tên người dùng</label>
+                <input asp-for="Username" class="form-control" readonly />
+                <span asp-validation-for="Username" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="FullName" class="control-label">Họ và tên</label>
+                <input asp-for="FullName" class="form-control" />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Email" class="control-label">Địa chỉ Email</label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <hr />
+            <p><em>Để trống nếu bạn không muốn thay đổi mật khẩu</em></p>
+
+            <div class="form-group mb-3">
+                <label for="NewPassword" class="control-label">Mật khẩu mới</label>
+                <input name="NewPassword" id="NewPassword" type="password" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label for="ConfirmPassword" class="control-label">Xác nhận mật khẩu mới</label>
+                <input name="ConfirmPassword" id="ConfirmPassword" type="password" class="form-control" />
+            </div>
+            <hr />
+
+            <div class="form-group mb-3">
+                <label asp-for="RoleID" class="control-label">Vai trò</label>
+                <select asp-for="RoleID" class="form-control" asp-items="ViewBag.Roles">
+                    <option value="">-- Chọn vai trò --</option>
+                </select>
+                <span asp-validation-for="RoleID" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check mb-3">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="IsActive" /> @Html.DisplayNameFor(model => model.IsActive)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Lưu thay đổi" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

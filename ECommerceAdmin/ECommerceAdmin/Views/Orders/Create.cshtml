@@ -1,0 +1,162 @@
+﻿@model ECommerceAdmin.Models.Order
+
+@{
+    ViewData["Title"] = "Tạo Đơn hàng mới";
+    var productsJson = Json.Serialize(ViewBag.Products);
+}
+
+<h1>@ViewData["Title"]</h1>
+<hr />
+
+<form asp-action="Create" method="post">
+    <div class="row">
+        <div class="col-md-6">
+            <h4>Thông tin đơn hàng</h4>
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="AccountID" class="control-label">Khách hàng</label>
+                <select asp-for="AccountID" class="form-control" asp-items="ViewBag.Accounts">
+                    <option value="">-- Chọn khách hàng --</option>
+                </select>
+                <span asp-validation-for="AccountID" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="col-md-12">
+            <h4>Chi tiết sản phẩm</h4>
+            <div class="row mb-3">
+                <div class="col-md-5">
+                    <label>Chọn sản phẩm</label>
+                    <select id="product-selector" class="form-control">
+                        <option value="">-- Chọn sản phẩm --</option>
+                        @foreach (var p in ViewBag.Products)
+                        {
+                            <option value="@p.ProductID" data-price="@p.Price">@p.ProductName</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label>Số lượng</label>
+                    <input type="number" id="product-quantity" class="form-control" value="1" min="1" />
+                </div>
+                <div class="col-md-2">
+                    <label>&nbsp;</label>
+                    <button type="button" id="add-product-btn" class="btn btn-success form-control">Thêm vào đơn</button>
+                </div>
+            </div>
+
+            <table class="table table-bordered">
+                <thead class="table-light">
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Số lượng</th>
+                        <th>Đơn giá</th>
+                        <th>Thành tiền</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="order-details-body">
+                    <!-- Các sản phẩm được thêm sẽ xuất hiện ở đây -->
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" class="text-end"><strong>Tổng cộng:</strong></td>
+                        <td id="total-amount" colspan="2"><strong>0 VNĐ</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+    <div class="form-group mt-3">
+        <input type="submit" value="Tạo đơn hàng" class="btn btn-primary" />
+        <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        $(document).ready(function () {
+            const products = JSON.parse('@Html.Raw(productsJson)');
+            let orderDetails = [];
+            let detailIndex = 0;
+
+            $('#add-product-btn').on('click', function () {
+                const productId = $('#product-selector').val();
+                const quantity = parseInt($('#product-quantity').val());
+
+                if (!productId || quantity <= 0) {
+                    alert('Vui lòng chọn sản phẩm và nhập số lượng hợp lệ.');
+                    return;
+                }
+
+                if (orderDetails.some(d => d.ProductID == productId)) {
+                    alert('Sản phẩm này đã có trong đơn hàng.');
+                    return;
+                }
+
+                const product = products.find(p => p.productId == productId);
+                if (!product) {
+                    alert('Không tìm thấy sản phẩm. Vui lòng thử lại.');
+                    return;
+                }
+                const detail = {
+                    ProductID: product.productId,
+                    ProductName: product.productName,
+                    Quantity: quantity,
+                    UnitPrice: product.price
+                };
+                orderDetails.push(detail);
+                renderOrderDetails();
+            });
+
+            function renderOrderDetails() {
+                const tbody = $('#order-details-body');
+                tbody.empty();
+                let total = 0;
+                detailIndex = 0;
+
+                orderDetails.forEach((detail, index) => {
+                    const subTotal = detail.Quantity * detail.UnitPrice;
+                    total += subTotal;
+                    const row = `
+                        <tr>
+                            <td>
+                                ${detail.ProductName}
+                                <input type="hidden" name="OrderDetails[${index}].ProductID" value="${detail.ProductID}" />
+                                <input type="hidden" name="OrderDetails[${index}].UnitPrice" value="${detail.UnitPrice}" />
+                            </td>
+                            <td>
+                                <input type="number" name="OrderDetails[${index}].Quantity" value="${detail.Quantity}" class="form-control quantity-input" data-product-id="${detail.ProductID}" min="1" />
+                            </td>
+                            <td>${detail.UnitPrice.toLocaleString('vi-VN')} VNĐ</td>
+                            <td>${subTotal.toLocaleString('vi-VN')} VNĐ</td>
+                            <td>
+                                <button type="button" class="btn btn-danger btn-sm remove-item-btn" data-product-id="${detail.ProductID}">Xóa</button>
+                            </td>
+                        </tr>`;
+                    tbody.append(row);
+                });
+                $('#total-amount').html(`<strong>${total.toLocaleString('vi-VN')} VNĐ</strong>`);
+            }
+
+            $('#order-details-body').on('click', '.remove-item-btn', function () {
+                const productId = $(this).data('product-id');
+                orderDetails = orderDetails.filter(d => d.ProductID != productId);
+                renderOrderDetails();
+            });
+
+            $('#order-details-body').on('change', '.quantity-input', function () {
+                const productId = $(this).data('product-id');
+                const newQuantity = parseInt($(this).val());
+                const detail = orderDetails.find(d => d.ProductID == productId);
+                if (detail && newQuantity > 0) {
+                    detail.Quantity = newQuantity;
+                    renderOrderDetails();
+                }
+            });
+        });
+    </script>
+}

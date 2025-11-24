@@ -1,0 +1,72 @@
+﻿@model ECommerceAdmin.Models.Order
+
+@{
+    ViewData["Title"] = "Chi tiết Đơn hàng #" + Model.OrderID;
+}
+
+<h1>@ViewData["Title"]</h1>
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+}
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+<div>
+    <h4>Thông tin chung</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">Khách hàng</dt>
+        <dd class="col-sm-9">@(Model.Account?.FullName ?? "N/A")</dd>
+
+        <dt class="col-sm-3">Ngày đặt hàng</dt>
+        <dd class="col-sm-9">@Model.OrderDate.ToString("dd/MM/yyyy HH:mm")</dd>
+
+        <dt class="col-sm-3">Tổng tiền</dt>
+        <dd class="col-sm-9">@Model.TotalAmount.ToString("C0")</dd>
+
+        <dt class="col-sm-3">Trạng thái</dt>
+        <dd class="col-sm-9">@Model.Status</dd>
+    </dl>
+</div>
+
+<div class="mt-4">
+    <h4>Chi tiết sản phẩm</h4>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Sản phẩm</th>
+                <th>Số lượng</th>
+                <th>Đơn giá</th>
+                <th>Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.OrderDetails != null && Model.OrderDetails.Any())
+            {
+                @foreach (var detail in Model.OrderDetails)
+                {
+                    <tr>
+                        <td>@(detail.Product?.ProductName ?? "Sản phẩm không tồn tại")</td>
+                        <td>@detail.Quantity</td>
+                        <td>@detail.UnitPrice.ToString("C0")</td>
+                        <td>@((detail.Quantity * detail.UnitPrice).ToString("N0"))</td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="4" class="text-center">Không có chi tiết sản phẩm.</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<div class="mt-4">
+    <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+</div>

@@ -1,0 +1,546 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ECommerceProject\\ECommerceAdmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\orders\\revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\orders\\revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\helpers\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\helpers\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\ecommerceadmin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\ecommerceadmin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|d:\\ecommerceproject\\ecommerceadmin\\ecommerceadmin\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6EB3931-6CD3-4697-B587-F1A59BE5597A}|ECommerceAdmin\\ECommerceAdmin.csproj|solutionrelative:ecommerceadmin\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAcwMMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:02:23.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:00:21.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Orders\\Details.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T17:06:42.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Models\\OrderDetail.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:44:59.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Account\\Index.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAhwJoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T15:57:04.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwE0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T17:05:17.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Revenue.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Revenue.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Orders\\Revenue.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Revenue.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Orders\\Revenue.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T16:46:43.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Models\\Order.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Order.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:41:51.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAhwCkBAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T15:50:17.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Create.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Account\\Create.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Create.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Account\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABkAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T09:44:36.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwP4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T09:44:21.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Account\\Edit.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Edit.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Account\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T09:46:32.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Models\\Account.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Account.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T09:52:32.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwEkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T18:16:35.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAewCsAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T17:28:44.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Orders\\Edit.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Orders\\Edit.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Orders\\Edit.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T17:29:21.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAhwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T19:18:14.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAADgvzIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T15:57:44.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAewAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T17:32:55.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAADgv18AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T16:24:45.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAhwJEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T15:56:33.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "ECommerceAdmin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T14:03:25.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAADwv+oAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:48:22.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Helpers\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Helpers\\PaginatedList.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Helpers\\PaginatedList.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Helpers\\PaginatedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T19:16:55.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Program.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Program.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:07:23.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\appsettings.Development.json",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\appsettings.Development.json",
+              "RelativeToolTip": "ECommerceAdmin\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T07:23:26.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:22:19.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\appsettings.json",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\appsettings.json",
+              "RelativeToolTip": "ECommerceAdmin\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-02T18:22:37.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ECommerceAdmin\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T16:27:39.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ECommerceAdmin.csproj",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\ECommerceAdmin.csproj",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\ECommerceAdmin.csproj",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\ECommerceAdmin.csproj",
+              "RelativeToolTip": "ECommerceAdmin\\ECommerceAdmin.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-02T19:16:17.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Models\\Category.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Category.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:00:14.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "ECommerceAdmin\\Models\\Role.cs",
+              "ToolTip": "D:\\ECommerceProject\\ECommerceAdmin\\ECommerceAdmin\\Models\\Role.cs",
+              "RelativeToolTip": "ECommerceAdmin\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T11:13:47.23Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
